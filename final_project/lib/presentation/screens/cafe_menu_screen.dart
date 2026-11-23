@@ -234,7 +234,7 @@ class _CafeMenuScreenState extends State<CafeMenuScreen> {
               NavigationDestination(
                 icon: Icon(Icons.list_alt_outlined),
                 selectedIcon: Icon(Icons.list_alt),
-                label: 'Browse',
+                label: 'Orders',
               ),
               NavigationDestination(
                 icon: Icon(Icons.shopping_cart_outlined),

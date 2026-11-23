@@ -73,7 +73,7 @@ class _HomeScreenState extends State<HomeScreen> {
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
           children: [
             Text(
-              'Hi, Jannah!',
+              'Hi, User!',
               style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                     fontWeight: FontWeight.w700,
                   ),
@@ -234,7 +234,7 @@ class _HomeScreenState extends State<HomeScreen> {
         onDestinationSelected: (index) {
           if (index != 0) {
             _showComingSoon(
-              ['Home', 'Browse', 'Cart', 'Profile'][index],
+              ['Home', 'Orders', 'Cart', 'Profile'][index],
             );
           }
         },
@@ -246,7 +246,7 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
           NavigationDestination(
             icon: Icon(Icons.list_alt_outlined),
-            label: 'Browse',
+            label: 'Orders',
           ),
           NavigationDestination(
             icon: Icon(Icons.shopping_cart_outlined),
