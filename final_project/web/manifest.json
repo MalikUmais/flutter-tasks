@@ -1,11 +1,11 @@
 {
-    "name": "final_project",
-    "short_name": "final_project",
+    "name": "Campus Bites",
+    "short_name": "Campus Bites",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#FAF5EB",
+    "theme_color": "#994529",
+    "description": "Browse campus cafés and order for pickup.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

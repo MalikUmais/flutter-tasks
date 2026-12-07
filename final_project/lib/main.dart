@@ -1,18 +1,37 @@
-import 'package:flutter/material.dart';
-import 'app/theme.dart';
+import 'package:material_ui/material_ui.dart';
+
 import 'app/router.dart';
+import 'app/theme.dart';
+import 'data/demo_session.dart';
 
-void main() => runApp(const MyApp());
+void main() => runApp(const CampusBitesApp());
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class CampusBitesApp extends StatefulWidget {
+  const CampusBitesApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return MaterialApp.router(
-      title: 'My App',
-      theme: appTheme,
-      routerConfig: appRouter,
-    );
+  State<CampusBitesApp> createState() => _CampusBitesAppState();
+}
+
+class _CampusBitesAppState extends State<CampusBitesApp> {
+  final _session = DemoSession();
+  late final _router = createRouter(_session);
+
+  @override
+  void dispose() {
+    _router.dispose();
+    _session.dispose();
+    super.dispose();
   }
+
+  @override
+  Widget build(BuildContext context) => SessionScope(
+    session: _session,
+    child: MaterialApp.router(
+      title: 'Campus Bites',
+      debugShowCheckedModeBanner: false,
+      theme: appTheme,
+      routerConfig: _router,
+    ),
+  );
 }
